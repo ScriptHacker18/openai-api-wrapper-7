@@ -5407,7 +5407,7 @@ __metadata:
     tailwindcss: ^3.1.8
     typescript: ^4.7.4
     uuid: ^9.0.1
-    web-vitals: ^3.4.0
+    web-vitals: ^5.0.3
   languageName: unknown
   linkType: soft
 
@@ -30169,10 +30169,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"web-vitals@npm:^3.4.0":
-  version: 3.5.2
-  resolution: "web-vitals@npm:3.5.2"
-  checksum: 4c208bb9384073c772055e9265a4cad4560dbbaeb111ec615ee23e71bbb952aacdf4e6bb8ffbfbe02b23540ac4f08d569d49fc0cd1e5d29c6c0ced566965320a
+"web-vitals@npm:^5.0.3":
+  version: 5.0.3
+  resolution: "web-vitals@npm:5.0.3"
+  checksum: 95d8538df63191e8a0f424f675f68d57ad1d4f83594d5fde4cfb8dfba4e045ac1f349acddf5c2bd5d5a32ee113bb1cc408ced5344fd2c6d5f1835a268304b65d
   languageName: node
   linkType: hard
 
